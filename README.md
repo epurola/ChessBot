@@ -1,4 +1,4 @@
-# BotFish ♟️🐟  
+# BotFish  
 You have heard of **Stockfish**, now get ready for **BotFish**!  
 
 # Current Rating: Around 2000 elo
@@ -7,7 +7,7 @@ You have heard of **Stockfish**, now get ready for **BotFish**!
 
 A powerful chess engine built with C++ that implements **iterative deepening**, **alpha-beta pruning**, **bitboards**, and **move ordering** for efficient gameplay.  
 
-## ⚡ Features  
+##  Features  
 
 - **Minimax Algorithm** with Alpha-Beta Pruning  
 - **Iterative Deepening** 
